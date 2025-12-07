@@ -1,0 +1,1 @@
+- [x] Add unique incremental ids (1-28) to each product object in frontend/product.json across all categories (coffee, desserts, milkshakes, bites, coffee-beans)

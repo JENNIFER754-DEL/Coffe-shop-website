@@ -1,0 +1,292 @@
+{
+  "coffee": [
+    {
+      "name": "Lungo Coffee",
+      "id": 1,
+      "priceCents": 300,
+      "image": "images/lunga coffee.jpeg",
+      "rating": {
+        "stars": 4,
+        "count": 87
+      }
+    },
+    {
+      "name": "Dalgona Coffee",
+      "id": 2,
+      "priceCents": 350,
+      "image": "images/dalgano-coffee-2.jpeg",
+      "rating": {
+        "stars": 5,
+        "count": 120
+      }
+    },
+    {
+      "name": "Iced Coffee",
+      "id": 3,
+      "priceCents": 250,
+      "image": "images/iced-coffee.jpeg",
+      "rating": {
+        "stars": 4,
+        "count": 95
+      }
+    },
+    {
+      "name": "Filter Coffee",
+      "id": 4,
+      "priceCents": 250,
+      "image": "images/filter-coffee.jpeg",
+      "rating": {
+        "stars": 4,
+        "count": 78
+      }
+    },
+    {
+      "name": "Espresso Coffee",
+      "id": 5,
+      "priceCents": 300,
+      "image": "images/espresson-coffee.jpeg",
+      "rating": {
+        "stars": 5,
+        "count": 150
+      }
+    },
+    {
+      "name": "Americano Coffee",
+      "id": 6,
+      "priceCents": 400,
+      "image": "images/americano-coffee.jpeg",
+      "rating": {
+        "stars": 4,
+        "count": 110
+      }
+    },
+    {
+      "name": "Cappuccino Coffee",
+      "id": 7,
+      "priceCents": 350,
+      "image": "images/cappucino.jpeg",
+      "rating": {
+        "stars": 5,
+        "count": 200
+      }
+    },
+    {
+      "name": "Latte Coffee",
+      "id": 8,
+      "priceCents": 400,
+      "image": "images/latte-coffee.jpeg",
+      "rating": {
+        "stars": 4,
+        "count": 130
+      }
+    },
+    {
+      "name": "Mocha Coffee",
+      "id": 9,
+      "priceCents": 350,
+      "image": "images/macho-coffee.jpeg",
+      "rating": {
+        "stars": 4,
+        "count": 85
+      }
+    }
+  ],
+  "desserts": [
+    {
+      "name": "Gulab jamun",
+      "id": 10,
+      "priceCents": 420,
+      "image": "images/gulab-jamun.jpeg",
+      "rating": {
+        "stars": 5,
+        "count": 60
+      }
+    },
+    {
+      "name": "Chocolate Tiramisu",
+      "id": 11,
+      "priceCents": 250,
+      "image": "images/chocolate-tiramisu.jpeg",
+      "rating": {
+        "stars": 4,
+        "count": 45
+      }
+    },
+    {
+      "name": "Churros",
+      "id": 12,
+      "priceCents": 450,
+      "image": "images/churros.jpeg",
+      "rating": {
+        "stars": 5,
+        "count": 80
+      }
+    },
+    {
+      "name": "Australian Lamingtons",
+      "id": 13,
+      "priceCents": 300,
+      "image": "images/lamingtons.jpeg",
+      "rating": {
+        "stars": 4,
+        "count": 55
+      }
+    }
+  ],
+  "milkshakes": [
+    {
+      "name": "Vanilla Milkshake",
+      "id": 14,
+      "priceCents": 250,
+      "image": "images/vanilla milkshake.jpeg",
+      "rating": {
+        "stars": 4,
+        "count": 70
+      }
+    },
+    {
+      "name": "Chocolate MilkShake",
+      "id": 15,
+      "priceCents": 350,
+      "image": "images/chocolate-milkshake.jpeg",
+      "rating": {
+        "stars": 5,
+        "count": 90
+      }
+    },
+    {
+      "name": "Strawberry Smoothie",
+      "id": 16,
+      "priceCents": 250,
+      "image": "images/strawberry-smoothie-shake.jpeg",
+      "rating": {
+        "stars": 4,
+        "count": 65
+      }
+    },
+    {
+      "name": "Coffee Milkshake",
+      "id": 17,
+      "priceCents": 250,
+      "image": "images/coffee-milkshake.jpeg",
+      "rating": {
+        "stars": 4,
+        "count": 75
+      }
+    }
+  ],
+  "bites": [
+    {
+      "name": "Croissants",
+      "id": 18,
+      "priceCents": 250,
+      "image": "images/croissants.jpeg",
+      "rating": {
+        "stars": 4,
+        "count": 100
+      }
+    },
+    {
+      "name": "Muffins",
+      "id": 19,
+      "priceCents": 250,
+      "image": "images/muffins.jpeg",
+      "rating": {
+        "stars": 4,
+        "count": 85
+      }
+    },
+    {
+      "name": "Vanilla Cake",
+      "id": 20,
+      "priceCents": 200,
+      "image": "images/vanilla-cake.jpeg",
+      "rating": {
+        "stars": 5,
+        "count": 120
+      }
+    },
+    {
+      "name": "Cookies",
+      "id": 21,
+      "priceCents": 300,
+      "image": "images/cookies-2.jpeg",
+      "rating": {
+        "stars": 4,
+        "count": 95
+      }
+    },
+    {
+      "name": "Brownies",
+      "id": 22,
+      "priceCents": 400,
+      "image": "images/brownies.jpeg",
+      "rating": {
+        "stars": 5,
+        "count": 110
+      }
+    },
+    {
+      "name": "Scones",
+      "id": 23,
+      "priceCents": 250,
+      "image": "images/scones.jpeg",
+      "rating": {
+        "stars": 4,
+        "count": 80
+      }
+    }
+  ],
+  "coffee-beans": [
+    {
+      "name": "Arabica Coffee",
+      "id": 24,
+      "priceCents": 400,
+      "image": "images/arabica-cofee- beans.jpeg",
+      "rating": {
+        "stars": 5,
+        "count": 140
+      }
+    },
+    {
+      "name": "Excelsa Coffee",
+      "id": 25,
+      "priceCents": 450,
+      "image": "images/excelsa.jpeg",
+      "rating": {
+        "stars": 4,
+        "count": 60
+      }
+    },
+    {
+      "name": "Liberica Coffee",
+      "id": 26,
+      "priceCents": 650,
+      "image": "images/liberica.jpeg",
+      "rating": {
+        "stars": 4,
+        "count": 50
+      }
+    },
+    {
+      "name": "Robusta Coffee",
+      "id": 27,
+      "priceCents": 550,
+      "image": "images/robusta-coffee-beans.jpeg",
+      "rating": {
+        "stars": 4,
+        "count": 75
+      }
+    },
+    {
+      "name": "Ground Coffee",
+      "id": 28,
+      "priceCents": 320,
+      "image": "images/ground-coffee.jpeg",
+      "rating": {
+        "stars": 5,
+        "count": 130
+      }
+    }
+  ]
+}

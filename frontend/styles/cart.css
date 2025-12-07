@@ -4,16 +4,31 @@
   gap: 80px;
 }
 
-.cart-heading{
+.cart-page-heading{
   text-align: center;
   font-family: Roboto, Arial;
   font-size: 26px;
+  margin-top: 120px;
 }
 
 .column-name {
   display: flex;
   justify-content: space-between;
   gap: 10px;
+}
+.cart-heading {
+  font-family: "Momo Trust Display", sans-serif;
+  font-size: 25px;
+  color: #220622;
+}
+.cart-products{
+  border: 1px solid black;
+  margin-bottom: 50px;
+  padding: 10px;
+  flex: 1;
+}
+.accumulation-button {
+  display: flex;
 }
 
 .cart-product-details{
@@ -25,9 +40,21 @@
   border: 1px solid rgb(224, 224, 224);
   height: 80px;
   padding: 5px;
-  box-shadow: 4px 4px 5px rgb(194, 194, 194);
+  /* box-shadow: 4px 4px 5px rgb(194, 194, 194); */
+  /* width: 100%; */
+  margin-bottom: 10px;
+  flex-shrink: 0;
 }
 
+.cart-product-details p{
+ font-family: Roboto, Arial;
+ font-size: 20px;
+}
+
+.cart-product-details button{
+  padding: 6px;
+  font-size: 17px;
+}
 .checkout-button {
   padding: 10px;
   background-color: #160a16;
@@ -43,4 +70,60 @@
   border: 1px solid rgb(224, 224, 224);
   padding: 5px;
   box-shadow: 4px 4px 5px rgb(194, 194, 194);  
+  background-color: #160a16;
+  color: white;
+  width: 100%;
+  text-align: center;
+}
+
+.order-summary-items{
+  font-family: Roboto, Arial;
+  font-size: 19px;
+}
+
+.item-name {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid rgb(194, 194, 194);
+
+}
+
+.sub-total{
+  display: flex;
+  justify-content: space-between;
+  gap: 200px;
+  border-bottom: 1px solid rgb(194, 194, 194);
+}
+
+.shipping{
+  display: flex;
+  justify-content: space-between;
+  gap: 200px;
+  border-bottom: 1px solid rgb(194, 194, 194);
+}
+
+.taxes {
+  display: flex;
+  justify-content: space-between;
+  gap: 200px;
+  border-bottom: 1px solid rgb(194, 194, 194);
+}
+
+.total{
+  display: flex;
+  justify-content: space-between;
+  gap: 200px;
+  margin-bottom: 15px; 
+  font-weight: 700;
+}
+
+.discount {
+  display: flex;
+  justify-content: space-between;
+  gap: 200px; 
+  border-bottom: 1px solid rgb(194, 194, 194);
+}
+
+.order-summary-section{
+  padding: 20px;
 }

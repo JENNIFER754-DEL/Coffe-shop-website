@@ -5,490 +5,122 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Document</title>
   <link rel="stylesheet" href="styles/menu.css ">
+  <link rel="stylesheet" href="styles/home-page.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Italianno&family=Momo+Signature&family=Momo+Trust+Display&family=Pacifico&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">  
 </head>
 <body>
-    <div class="special-offers">
+    <header>
+      <div class="header-section">
+        <div class="navbar-section">
+          <div class="title">
+            <p>THE CAFE NOOK</p>
+          </div>
+
+          <nav>
+            <ul class="navbar">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="menu.html">Menu</a></li>
+              <li><a href="gallery.html">Gallery</a></li>
+              <li><a href="cart.html">Cart</a></li>
+            </ul>            
+          </nav>      
+        </div>
+        </div>
+      </div>        
+    </header>  
+    
+    <div class="menu-and-price">
       <div>
-        <p>COFFEE</p>
+        <div class="menu-header">
+          <p>MENU</p>
+          <div class="search-product-section">
+            <input class="search-bar" type="text" placeholder="search">
+            <img src="images/search-button-svgrepo-com.svg" alt="">
+          </div>
+          <div class="shopping-cart-svg">
+           <img src="images/shopping-cart-svgrepo-com.svg" alt="">
+          <div>
+          <p class="cart-quantity js-cart-quantity">0</p>
+          </div>         
+          </div>
+        </div>
+        </div>
       </div>
-      
-      <div class="special-coffee-grid">
-        <div class="offer">
-          <div class="offer-image-preview">
-            <img src="images/lunga coffee.jpeg" alt="">
-          </div>
-          <div>
-            <div class="offer-product-details">
-              <p>Lungo Coffee</p>
-              <p>a long-pulled espresso with a smoother body and richer aroma</p>
-            </div>
-            <div class="price">
-              <p>$2.50</p>
-              <button>Order</button>
-            </div>
-          </div>
+    </div> 
+
+      <div class="coffee-section">
+        <div class="section-grid-header">
+          <p>Our Special Coffee</p>
         </div>
 
-        <div class="offer">
-          <div class="offer-image-preview">
-            <img src="images/dalgano-coffee-2.jpeg" alt="">
-          </div>
-          <div>
-            <div class="offer-product-details">
-              <p>Dalgona Coffee</p>
-              <p>a long-pulled espresso with a smoother body and richer aroma</p>
-            </div>
-            <div class="price">
-              <p>$2.50</p>
-              <button>Order</button>
-            </div>
-          </div>
+        <div class="product-grid">
         </div>
-
-        <div class="offer">
-          <div class="offer-image-preview">
-            <img src="images/iced-coffee.jpeg" alt="">
-          </div>
-          <div>
-            <div class="offer-product-details">
-              <p>Iced Coffee</p>
-              <p>a long-pulled espresso with a smoother body and richer aroma</p>
-            </div>
-            <div class="price">
-              <p>$2.50</p>
-              <button>Order</button>
-            </div>
-          </div>
-        </div>
-
-        <div class="offer">
-          <div class="offer-image-preview">
-            <img src="images/filter-coffee.jpeg" alt="">
-          </div>
-          <div>
-            <div>
-              <p>Filter Coffee</p>
-              <p>a long-pulled espresso with a smoother body and richer aroma</p>
-            </div>
-            <div class="price">
-              <p>$2.50</p>
-              <button>Order</button>
-            </div>
-          </div>
-        </div>
-
-
-        <div class="offer">
-          <div class="offer-image-preview">
-            <img src="images/espresson-coffee.jpeg" alt="">
-          </div>
-          <div>
-            <div>
-              <p>Espresso Coffee</p>
-              <p>a long-pulled espresso with a smoother body and richer aroma</p>
-            </div>
-            <div class="price">
-              <p>$2.50</p>
-              <button>Order</button>
-            </div>
-          </div>
-        </div>  
-        
-        <div class="offer">
-          <div class="offer-image-preview">
-            <img src="images/americano-coffee.jpeg" alt="">
-          </div>
-          <div>
-            <div>
-              <p>Americano Coffee</p>
-              <p>a long-pulled espresso with a smoother body and richer aroma</p>
-            </div>
-            <div class="price">
-              <p>$2.50</p>
-              <button>Order</button>
-            </div>
-          </div>
-        </div>    
-        
-        <div class="offer">
-          <div class="offer-image-preview">
-            <img src="images/cappucino.jpeg" alt="">
-          </div>
-          <div>
-            <div>
-              <p>cappucino Coffee</p>
-              <p>a long-pulled espresso with a smoother body and richer aroma</p>
-            </div>
-            <div class="price">
-              <p>$2.50</p>
-              <button>Order</button>
-            </div>
-          </div>
-        </div> 
-        
-        <div class="offer">
-          <div class="offer-image-preview">
-            <img src="images/latte-coffee.jpeg" alt="">
-          </div>
-          <div>
-            <div>
-              <p>Latte Coffee</p>
-              <p>a long-pulled espresso with a smoother body and richer aroma</p>
-            </div>
-            <div class="price">
-              <p>$2.50</p>
-              <button>Order</button>
-            </div>
-          </div>
-        </div> 
-        
-        <div class="offer">
-          <div class="offer-image-preview">
-            <img src="images/macho-coffee.jpeg" alt="">
-          </div>
-          <div>
-            <div>
-              <p>Mocha Coffee</p>
-              <p>a long-pulled espresso with a smoother body and richer aroma</p>
-            </div>
-            <div class="price">
-              <p>$2.50</p>
-              <button>Order</button>
-            </div>
-          </div>
-        </div>        
       </div>
 
 
-      <div class="special-desserts">
-        <div>
+      <div class="desserts-section">
+        <div class="section-grid-header">
           <p>Our Special Dessert</p>
         </div>
-      <div class="special-coffee-grid">
-        <div class="offer">
-          <div class="offer-image-preview">
-            <img src="images/gulab-jamun.jpeg" alt="">
-          </div>
-          <div>
-            <div>
-              <p>Gulab jamun</p>
-              <p>a long-pulled espresso with a smoother body and richer aroma</p>
-            </div>
-            <div class="price">
-              <p>$2.50</p>
-              <button>Order</button>
-            </div>
-          </div>
-        </div>
-
-        <div class="offer">
-          <div class="offer-image-preview">
-            <img src="images/chocolate-tiramisu.jpeg" alt="">
-          </div>
-          <div>
-            <div>
-              <p>Chocolate Tiramisu</p>
-              <p>a long-pulled espresso with a smoother body and richer aroma</p>
-            </div>
-            <div class="price">
-              <p>$2.50</p>
-              <button>Order</button>
-            </div>
-          </div>
-        </div>
-
-        <div class="offer">
-          <div class="offer-image-preview">
-            <img src="images/churros.jpeg" alt="">
-          </div>
-          <div>
-            <div>
-              <p>Churros</p>
-              <p>a long-pulled espresso with a smoother body and richer aroma</p>
-            </div>
-            <div class="price">
-              <p>$2.50</p>
-              <button>Order</button>
-            </div>
-          </div>
-        </div>
-
-        <div class="offer">
-          <div class="offer-image-preview">
-            <img src="images/lamingtons.jpeg" alt="">
-          </div>
-          <div>
-            <div>
-              <p>Australian Lamingtons</p>
-              <p>a long-pulled espresso with a smoother body and richer aroma</p>
-            </div>
-            <div class="price">
-              <p>$2.50</p>
-              <button>Order</button>
-            </div>
-          </div>
-        </div>
+      <div class="product-grid">
       </div>        
       </div>
 
-      <div class="special-desserts">
-        <div>
+      <div class="milkshakes-section">
+        <div class="section-grid-header">
           <p>Milkshakes</p>
         </div>
-      <div class="special-coffee-grid">
-        <div class="offer">
-          <div class="offer-image-preview">
-            <img src="images/vanilla milkshake.jpeg" alt="">
-          </div>
-          <div>
-            <div>
-              <p>vanilla Milkshake</p>
-              <p>a long-pulled espresso with a smoother body and richer aroma</p>
-            </div>
-            <div class="price">
-              <p>$2.50</p>
-              <button>Order</button>
-            </div>
-          </div>
-        </div>
-
-        <div class="offer">
-          <div class="offer-image-preview">
-            <img src="images/chocolate-milkshake.jpeg" alt="">
-          </div>
-          <div>
-            <div>
-              <p>Chocolate MilkShake</p>
-              <p>a long-pulled espresso with a smoother body and richer aroma</p>
-            </div>
-            <div class="price">
-              <p>$2.50</p>
-              <button>Order</button>
-            </div>
-          </div>
-        </div>
-
-        <div class="offer">
-          <div class="offer-image-preview">
-            <img src="images/strawberry-smoothie-shake.jpeg" alt="">
-          </div>
-          <div>
-            <div>
-              <p>Strawberry Smoothie</p>
-              <p>a long-pulled espresso with a smoother body and richer aroma</p>
-            </div>
-            <div class="price">
-              <p>$2.50</p>
-              <button>Order</button>
-            </div>
-          </div>
-        </div>
-
-        <div class="offer">
-          <div class="offer-image-preview">
-            <img src="images/coffee-milkshake.jpeg" alt="">
-          </div>
-          <div>
-            <div>
-              <p>Coffee Milkshake</p>
-              <p>a long-pulled espresso with a smoother body and richer aroma</p>
-            </div>
-            <div class="price">
-              <p>$2.50</p>
-              <button>Order</button>
-            </div>
-          </div>
-        </div>
+      <div class="product-grid">
       </div>        
-      </div>  
-      
-      <div class="special-desserts">
-        <div>
+      </div>
+
+      <div class="bites-section">
+        <div class="section-grid-header">
           <p>Bites</p>
         </div>
-      <div class="special-coffee-grid">
-        <div class="offer">
-          <div class="offer-image-preview">
-            <img src="images/croissants.jpeg" alt="">
-          </div>
-          <div>
-            <div>
-              <p>croissants</p>
-              <p>a long-pulled espresso with a smoother body and richer aroma</p>
-            </div>
-            <div class="price">
-              <p>$2.50</p>
-              <button>Order</button>
-            </div>
-          </div>
-        </div>
-
-        <div class="offer">
-          <div class="offer-image-preview">
-            <img src="images/muffins.jpeg" alt="">
-          </div>
-          <div>
-            <div>
-              <p>Muffins</p>
-              <p>a long-pulled espresso with a smoother body and richer aroma</p>
-            </div>
-            <div class="price">
-              <p>$2.50</p>
-              <button>Order</button>
-            </div>
-          </div>
-        </div>
-
-        <div class="offer">
-          <div class="offer-image-preview">
-            <img src="images/vanilla-cake.jpeg" alt="">
-          </div>
-          <div>
-            <div class="offer-product-details">
-              <p>vanilla cake</p>
-              <p>a long-pulled espresso with a smoother body and richer aroma</p>
-            </div>
-            <div class="price">
-              <p>$2.50</p>
-              <button>Order</button>
-            </div>
-          </div>
-        </div>
-
-        <div class="offer">
-          <div class="offer-image-preview">
-            <img src="images/cookies-2.jpeg" alt="">
-          </div>
-          <div>
-            <div>
-              <p>Cookies</p>
-              <p>a long-pulled espresso with a smoother body and richer aroma</p>
-            </div>
-            <div class="price">
-              <p>$2.50</p>
-              <button>Order</button>
-            </div>
-          </div>
-        </div>
-
-        <div class="offer">
-          <div class="offer-image-preview">
-            <img src="images/brownies.jpeg" alt="">
-          </div>
-          <div>
-            <div>
-              <p>Brownies</p>
-              <p>a long-pulled espresso with a smoother body and richer aroma</p>
-            </div>
-            <div class="price">
-              <p>$2.50</p>
-              <button>Order</button>
-            </div>
-          </div>
-        </div>  
-        
-        <div class="offer">
-          <div class="offer-image-preview">
-            <img src="images/scones.jpeg" alt="">
-          </div>
-          <div>
-            <div>
-              <p>Scones</p>
-              <p>a long-pulled espresso with a smoother body and richer aroma</p>
-            </div>
-            <div class="price">
-              <p>$2.50</p>
-              <button>Order</button>
-            </div>
-          </div>
-        </div>        
+      <div class="product-grid">
       </div>        
-      </div>  
-      
-      <div class="special-desserts">
-        <div>
+      </div>
+
+      <div class="coffee-beans-section">
+        <div class="section-grid-header">
           <p>Coffe Beans</p>
         </div>
-      <div class="special-coffee-grid">
-        <div class="offer">
-          <div class="offer-image-preview">
-            <img src="images/arabica-cofee- beans.jpeg" alt="">
-          </div>
-          <div>
-            <div>
-              <p>Arabica Coffee</p>
-              <p>a long-pulled espresso with a smoother body and richer aroma</p>
-            </div>
-            <div class="price">
-              <p>$2.50</p>
-              <button>Order</button>
-            </div>
-          </div>
-        </div>
-
-        <div class="offer">
-          <div class="offer-image-preview">
-            <img src="images/excelsa.jpeg" alt="">
-          </div>
-          <div>
-            <div>
-              <p>Excelsa coffee</p>
-              <p>a long-pulled espresso with a smoother body and richer aroma</p>
-            </div>
-            <div class="price">
-              <p>$2.50</p>
-              <button>Order</button>
-            </div>
-          </div>
-        </div>
-
-        <div class="offer">
-          <div class="offer-image-preview">
-            <img src="images/liberica.jpeg" alt="">
-          </div>
-          <div>
-            <div>
-              <p>Liberica Coffee</p>
-              <p>a long-pulled espresso with a smoother body and richer aroma</p>
-            </div>
-            <div class="price">
-              <p>$2.50</p>
-              <button>Order</button>
-            </div>
-          </div>
-        </div>
-
-        <div class="offer">
-          <div class="offer-image-preview">
-            <img src="images/robusta-coffee-beans.jpeg" alt="">
-          </div>
-          <div>
-            <div>
-              <p>Robusta Coffee</p>
-              <p>a long-pulled espresso with a smoother body and richer aroma</p>
-            </div>
-            <div class="price">
-              <p>$2.50</p>
-              <button>Order</button>
-            </div>
-          </div>
-        </div>  
-        
-        <div class="offer">
-          <div class="offer-image-preview">
-            <img src="images/ground-coffee.jpeg" alt="">
-          </div>
-          <div>
-            <div>
-              <p>Ground Coffee</p>
-              <p>a long-pulled espresso with a smoother body and richer aroma</p>
-            </div>
-            <div class="price">
-              <p>$2.50</p>
-              <button>Order</button>
-            </div>
-          </div>
-        </div>         
+      <div class="product-grid">        
     </div>  
+
+     <footer>
+      <div class="footer-section">
+         <div>
+          <p>location</p>
+          <p>Hidden Haven, Riverside Lane, Westlands, Nairobi</p>
+         </div>
+
+         <div class="contact-info">
+          <div>
+          <p>Contact us:</p>
+          </div>
+          <div>
+          <p>📞 Phone:+254 712 345 678|</p>
+          <p>✉️ Email:hello@coffeandbites.co.ke|</p>
+          <p>💬 WhatsApp:+254 712 345 678</p>
+          </div>
+         </div>
+
+         <div class="socialmedia-options">
+          <p>Follow Us</p>
+          <div class="social-media-icons">
+          <img src="images/instagram-2-1-logo.svg" alt="">
+          <img src="images/tiktok-logo-logo.svg" alt="">
+          <img src="images/twitter-3-logo.svg" alt="">
+          <img src="images/facebook-2-logo.svg" alt="">    
+         </div>
+         </div>
+      </div>
+    </footer>  
+
+  <script src="scripts/menu.js"></script>  
 </body>
 </html>

@@ -28,19 +28,27 @@ nav {
   flex: 1;
   display: flex;
 }
-
 .navbar {
   display: flex;
-  gap: 50px;
-  flex: 1;
-  padding: 0 100px;
+  /* gap: 5px; */
+  list-style: none;
+  /* text-decoration: none; */
+  align-items: center;
+  gap: 100px;
+  margin-left: 50px;
+}
+.navbar li a{
+  /* display: flex; */
+  /* gap: 50px; */
+  /* flex: 1; */
+  /* padding: 0 ; */
   font-family: Roboto, arial;
   list-style: none;
   color: white;
   font-size: 19px;   
   cursor: pointer; 
+  text-decoration: none;
 }
-
 
 .header-background-image {
   position: absolute;
@@ -135,7 +143,7 @@ nav {
   font-family: "Pacifico", cursive;
   font-weight: 400;
   font-style: normal;
-  font-size: 60px;
+  font-size: 40px;
   margin: 0;
 }
 
@@ -240,8 +248,8 @@ nav {
 
 .testimonials-section-title p{
   font-family: "Momo Trust Display", sans-serif;
-  font-weight: 400;
-  font-size: 22px;
+  font-weight: 700;
+  font-size: 28px;
   margin: 0;
 }
 .name-and-rating {
@@ -318,10 +326,16 @@ nav {
   left:0; */
   height: 80px;
   margin-top: 30px;
+  gap: 20px;
 }
 
 .contact-info {
   display: flex;
+  flex-direction: column;
+}
+
+.contact-info p{
+  margin: 0;
 }
 
 .social-media-icons {
